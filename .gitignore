@@ -16,3 +16,6 @@
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# local assistant files
+CLAUDE.md
